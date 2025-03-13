@@ -11,7 +11,7 @@ Our app's purpose is to help users find matching outfit's online at an equal or 
 * Fashion Suggestions: Uses Gemini API to suggest affordable/expensive versions of the outfit inputted.
 * Database Integration: Links to clothing results available to user on login.
 
-# Interface Mockup
+# System Diagram
 ![Untitled](https://github.com/user-attachments/assets/2a084d5d-8c5f-4d58-8e02-efacd0c2ef46)
 
 # Technology Used
@@ -20,7 +20,7 @@ Our app's purpose is to help users find matching outfit's online at an equal or 
 * Gemini API for AI integration
 * Google Cloud Databases
 
-# Example User Usage
+# Interface Mockup
 ![image](https://github.com/user-attachments/assets/abeca1fa-e5d2-408b-bb89-34f2087a0a58)
 User sign up or logs in on top-right corner
 
