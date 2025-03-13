@@ -12,7 +12,7 @@ Our app's purpose is to help users find matching outfit's online at an equal or 
 * Database Integration: Links to clothing results available to user on login.
 
 # System Diagram
-![Untitled](https://github.com/user-attachments/assets/2a084d5d-8c5f-4d58-8e02-efacd0c2ef46)
+![image](https://github.com/user-attachments/assets/b334bce7-69b2-4304-ab57-83ae993efcf2)
 
 # Technology Used
 * Express, React, and Node for frontend/backend
