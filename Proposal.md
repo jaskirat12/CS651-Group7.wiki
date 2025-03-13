@@ -9,7 +9,7 @@ Our app's purpose is to help users find matching outfit's online at an equal or 
 * Image uploading: Upload images via Pinterest, or from computer.
 * Object and Label Detection : Uses Google Cloud Vision API to detect clothes like shirts, ties, pants, and shoes.
 * Fashion Suggestions: Uses Gemini API to suggest affordable/expensive versions of the outfit inputted.
-* Database Integration: Links to clothing results available to user on login.
+* Database Integration: Amazon Product Advertising API makes clothing results available to user on login.
 
 # System Diagram
 ![image](https://github.com/user-attachments/assets/b334bce7-69b2-4304-ab57-83ae993efcf2)
