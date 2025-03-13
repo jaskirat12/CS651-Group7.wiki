@@ -19,6 +19,7 @@ Our app's purpose is to help users find matching outfit's online at an equal or 
 * Pinterest API for image uploading
 * Gemini API for AI integration
 * Google Cloud Databases
+* Amazon Product Advertising API
 
 # Interface Mockup
 ![image](https://github.com/user-attachments/assets/abeca1fa-e5d2-408b-bb89-34f2087a0a58)
