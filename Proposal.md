@@ -12,7 +12,8 @@ Our app's purpose is to help users find matching outfit's online at an equal or 
 * Database Integration: Amazon Product Advertising API makes clothing results available to user on login.
 
 # System Diagram
-![image](https://github.com/user-attachments/assets/90a2a4eb-6612-4113-8952-337b99740916)
+![image](https://github.com/user-attachments/assets/b07dbe7b-994f-44c8-8acb-ecff2a361a27)
+
 
 # Technology Used
 * Express, React, and Node for frontend/backend
